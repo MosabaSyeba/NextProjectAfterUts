@@ -1,0 +1,208 @@
+@page "/courses"
+@using NextProjectAfterUTS.Shared.DTOs
+@using NextProjectAfterUTS.Shared.Services
+@inject ICourseService CourseService
+@inject NavigationManager NavManager
+@implements IDisposable
+
+<PageTitle>Course List</PageTitle>
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h3 class="mb-0">Course List</h3>
+    <button class="btn btn-success" @onclick="NavigateToCreate">
+        <i class="oi oi-plus"></i> Add Course
+    </button>
+</div>
+
+<div class="mb-4">
+    <input type="text"
+           class="form-control"
+           placeholder="Search Courses..."
+           @bind="searchTerm"
+           @bind:event="oninput"
+           @onkeyup="HandleSearch" />
+</div>
+
+@if (isLoading)
+{
+    <p><em>Loading course data...</em></p>
+}
+else if (courses == null || !courses.Any())
+{
+    // Display different messages based on search term for better UX
+    if (!string.IsNullOrEmpty(searchTerm))
+    {
+        <div class="alert alert-warning">No courses match **"@searchTerm"**. Try a different search term.</div>
+    }
+    else
+    {
+        <div class="alert alert-info">No courses are available yet. Please add a new course.</div>
+    }
+}
+else
+{
+    // Grid layout (4 columns on desktop, 1 column on mobile) for Cards
+    <div class="row">
+        @foreach (var course in courses)
+        {
+            <div class="col-12 col-md-6 col-lg-4 mb-4">
+                <div class="card shadow h-100">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title text-primary">@course.Title</h5>
+                        @* Assuming TrainerName is part of CourseDto or retrieved separately *@
+                        <h6 class="card-subtitle mb-2 text-muted">Trainer: @course.TrainerName</h6>
+                        <p class="card-text flex-grow-1">
+                            @course.Description
+                        </p>
+
+                        <p class="card-text font-weight-bold mt-auto">
+                            @FormatCurrency(course.Price)
+                        </p>
+
+                        <div class="mt-3">
+                            <button class="btn btn-sm btn-primary" @onclick="() => NavigateToEdit(course.Id)">Edit</button>
+                            <button class="btn btn-sm btn-danger ml-2" @onclick="() => ConfirmDelete(course.Id, course.Title)">Delete</button>
+                            <button class="btn btn-sm btn-info ml-2" @onclick="() => NavigateToDetail(course.Id)">Detail</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+}
+
+@if (showDeleteConfirmation)
+{
+    <div class="modal d-block" tabindex="-1" role="dialog" style="background-color: rgba(0,0,0,0.5);">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Confirm Deletion</h5>
+                    <button type="button" class="close" @onclick="CancelDelete" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <p>Are you sure you want to delete the course **@courseToDeleteTitle** (ID: @courseToDeleteId)?</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" @onclick="CancelDelete">Cancel</button>
+                    <button type="button" class="btn btn-danger" @onclick="ExecuteDelete">Delete</button>
+                </div>
+            </div>
+        </div>
+    </div>
+}
+
+@code {
+    private List<CourseDto> courses = new List<CourseDto>();
+    private string searchTerm = string.Empty;
+    private bool isLoading = true;
+    private System.Timers.Timer? debounceTimer;
+
+    // State for delete confirmation
+    private bool showDeleteConfirmation = false;
+    private int courseToDeleteId = 0;
+    private string courseToDeleteTitle = string.Empty;
+
+    protected override async Task OnInitializedAsync()
+    {
+        await LoadCourses();
+
+        // Setup debounce timer for search
+        debounceTimer = new System.Timers.Timer(300); // 300ms delay
+        debounceTimer.Elapsed += async (sender, e) =>
+        {
+            debounceTimer.Stop();
+            // Using InvokeAsync to update the UI thread
+            await InvokeAsync(LoadCourses);
+        };
+        debounceTimer.AutoReset = false;
+    }
+
+    private async Task LoadCourses()
+    {
+        try
+        {
+            // Set loading state and notify UI
+            isLoading = true;
+            StateHasChanged();
+
+            // Call service to get the course list
+            // *** This is the critical line to debug if no data shows up ***
+            var results = await CourseService.GetCourses(searchTerm);
+            courses = results?.ToList() ?? new List<CourseDto>();
+        }
+        catch (Exception ex)
+        {
+            // Log the exception to the console
+            Console.WriteLine($"Error loading courses: {ex.Message}");
+            // Ensure UI shows an empty list on failure
+            courses = new List<CourseDto>();
+        }
+        finally
+        {
+            // Reset loading state and notify UI
+            isLoading = false;
+            StateHasChanged();
+        }
+    }
+
+    private void HandleSearch(KeyboardEventArgs e)
+    {
+        // Reset and restart the timer on every input
+        debounceTimer?.Stop();
+        debounceTimer?.Start();
+    }
+
+    private string FormatCurrency(decimal price)
+    {
+        // Format price to Indonesian Rupiah (Rp)
+        return price.ToString("C", System.Globalization.CultureInfo.CreateSpecificCulture("id-ID"));
+    }
+
+    // --- Navigation ---
+    private void NavigateToCreate() => NavManager.NavigateTo("/courses/create");
+    private void NavigateToEdit(int id) => NavManager.NavigateTo($"/courses/edit/{id}");
+    private void NavigateToDetail(int id) => NavManager.NavigateTo($"/courses/detail/{id}");
+
+    // --- Delete ---
+    private void ConfirmDelete(int id, string title)
+    {
+        courseToDeleteId = id;
+        courseToDeleteTitle = title;
+        showDeleteConfirmation = true;
+    }
+
+    private void CancelDelete()
+    {
+        showDeleteConfirmation = false;
+        courseToDeleteId = 0;
+        courseToDeleteTitle = string.Empty;
+    }
+
+    private async Task ExecuteDelete()
+    {
+        try
+        {
+            await CourseService.DeleteCourse(courseToDeleteId);
+            await LoadCourses(); // Reload list after successful delete
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine($"Error deleting course: {ex.Message}");
+        }
+        finally
+        {
+            CancelDelete();
+        }
+    }
+
+    /// <summary>
+    /// Mandatory implementation of IDisposable to clean up the timer.
+    /// </summary>
+    public void Dispose()
+    {
+        debounceTimer?.Dispose();
+    }
+}

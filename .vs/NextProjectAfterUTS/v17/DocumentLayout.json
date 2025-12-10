@@ -1,0 +1,750 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts.shared\\layout\\navmenu.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|solutionrelative:nextprojectafteruts.shared\\layout\\navmenu.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts.shared\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|solutionrelative:nextprojectafteruts.shared\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts.shared\\wwwroot\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|solutionrelative:nextprojectafteruts.shared\\wwwroot\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts.shared\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|solutionrelative:nextprojectafteruts.shared\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C31DE84C-83E0-4C3C-AD58-8E40E6CE8455}|NextProjectAfterUTS.Web\\NextProjectAfterUTS.Web.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C31DE84C-83E0-4C3C-AD58-8E40E6CE8455}|NextProjectAfterUTS.Web\\NextProjectAfterUTS.Web.csproj|solutionrelative:nextprojectafteruts.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71D0B869-ABC0-4F59-99A9-43E678592CA5}|NextProjectAfterUTS.Backend\\NextProjectAfterUTS.Backend.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts.backend\\controllers\\englishcoursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71D0B869-ABC0-4F59-99A9-43E678592CA5}|NextProjectAfterUTS.Backend\\NextProjectAfterUTS.Backend.csproj|solutionrelative:nextprojectafteruts.backend\\controllers\\englishcoursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts.shared\\services\\icourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|solutionrelative:nextprojectafteruts.shared\\services\\icourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts.shared\\services\\courseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|solutionrelative:nextprojectafteruts.shared\\services\\courseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts.shared\\services\\itrainerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|solutionrelative:nextprojectafteruts.shared\\services\\itrainerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts.shared\\services\\trainerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|solutionrelative:nextprojectafteruts.shared\\services\\trainerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts.shared\\pages\\traineredit.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|solutionrelative:nextprojectafteruts.shared\\pages\\traineredit.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts.shared\\pages\\trainerlist.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|solutionrelative:nextprojectafteruts.shared\\pages\\trainerlist.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts.shared\\pages\\trainerdetail.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|solutionrelative:nextprojectafteruts.shared\\pages\\trainerdetail.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts.shared\\pages\\trainercreate.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|solutionrelative:nextprojectafteruts.shared\\pages\\trainercreate.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts.shared\\pages\\courseedit.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|solutionrelative:nextprojectafteruts.shared\\pages\\courseedit.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts.shared\\pages\\courselist.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|solutionrelative:nextprojectafteruts.shared\\pages\\courselist.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts.shared\\pages\\coursecreate.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|solutionrelative:nextprojectafteruts.shared\\pages\\coursecreate.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts.shared\\pages\\coursedetail.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|solutionrelative:nextprojectafteruts.shared\\pages\\coursedetail.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts.shared\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|solutionrelative:nextprojectafteruts.shared\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C31DE84C-83E0-4C3C-AD58-8E40E6CE8455}|NextProjectAfterUTS.Web\\NextProjectAfterUTS.Web.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts.web\\nextprojectafteruts.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C31DE84C-83E0-4C3C-AD58-8E40E6CE8455}|NextProjectAfterUTS.Web\\NextProjectAfterUTS.Web.csproj|solutionrelative:nextprojectafteruts.web\\nextprojectafteruts.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71D0B869-ABC0-4F59-99A9-43E678592CA5}|NextProjectAfterUTS.Backend\\NextProjectAfterUTS.Backend.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts.backend\\controllers\\uploadcontroller.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71D0B869-ABC0-4F59-99A9-43E678592CA5}|NextProjectAfterUTS.Backend\\NextProjectAfterUTS.Backend.csproj|solutionrelative:nextprojectafteruts.backend\\controllers\\uploadcontroller.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71D0B869-ABC0-4F59-99A9-43E678592CA5}|NextProjectAfterUTS.Backend\\NextProjectAfterUTS.Backend.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts.backend\\controllers\\trainerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71D0B869-ABC0-4F59-99A9-43E678592CA5}|NextProjectAfterUTS.Backend\\NextProjectAfterUTS.Backend.csproj|solutionrelative:nextprojectafteruts.backend\\controllers\\trainerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE8209D5-A36B-4F14-8F40-8C1F3951BF70}|NextProjectAfterUTS\\NextProjectAfterUTS.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts\\nextprojectafteruts.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EE8209D5-A36B-4F14-8F40-8C1F3951BF70}|NextProjectAfterUTS\\NextProjectAfterUTS.csproj|solutionrelative:nextprojectafteruts\\nextprojectafteruts.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71D0B869-ABC0-4F59-99A9-43E678592CA5}|NextProjectAfterUTS.Backend\\NextProjectAfterUTS.Backend.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts.backend\\nextprojectafteruts.backend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{71D0B869-ABC0-4F59-99A9-43E678592CA5}|NextProjectAfterUTS.Backend\\NextProjectAfterUTS.Backend.csproj|solutionrelative:nextprojectafteruts.backend\\nextprojectafteruts.backend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts.shared\\nextprojectafteruts.shared.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|solutionrelative:nextprojectafteruts.shared\\nextprojectafteruts.shared.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE8209D5-A36B-4F14-8F40-8C1F3951BF70}|NextProjectAfterUTS\\NextProjectAfterUTS.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE8209D5-A36B-4F14-8F40-8C1F3951BF70}|NextProjectAfterUTS\\NextProjectAfterUTS.csproj|solutionrelative:nextprojectafteruts\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE8209D5-A36B-4F14-8F40-8C1F3951BF70}|NextProjectAfterUTS\\NextProjectAfterUTS.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EE8209D5-A36B-4F14-8F40-8C1F3951BF70}|NextProjectAfterUTS\\NextProjectAfterUTS.csproj|solutionrelative:nextprojectafteruts\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE8209D5-A36B-4F14-8F40-8C1F3951BF70}|NextProjectAfterUTS\\NextProjectAfterUTS.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts\\wwwroot\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{EE8209D5-A36B-4F14-8F40-8C1F3951BF70}|NextProjectAfterUTS\\NextProjectAfterUTS.csproj|solutionrelative:nextprojectafteruts\\wwwroot\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71D0B869-ABC0-4F59-99A9-43E678592CA5}|NextProjectAfterUTS.Backend\\NextProjectAfterUTS.Backend.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts.backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71D0B869-ABC0-4F59-99A9-43E678592CA5}|NextProjectAfterUTS.Backend\\NextProjectAfterUTS.Backend.csproj|solutionrelative:nextprojectafteruts.backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71D0B869-ABC0-4F59-99A9-43E678592CA5}|NextProjectAfterUTS.Backend\\NextProjectAfterUTS.Backend.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts.backend\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71D0B869-ABC0-4F59-99A9-43E678592CA5}|NextProjectAfterUTS.Backend\\NextProjectAfterUTS.Backend.csproj|solutionrelative:nextprojectafteruts.backend\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71D0B869-ABC0-4F59-99A9-43E678592CA5}|NextProjectAfterUTS.Backend\\NextProjectAfterUTS.Backend.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts.backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{71D0B869-ABC0-4F59-99A9-43E678592CA5}|NextProjectAfterUTS.Backend\\NextProjectAfterUTS.Backend.csproj|solutionrelative:nextprojectafteruts.backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts.shared\\models\\trainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|solutionrelative:nextprojectafteruts.shared\\models\\trainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts.shared\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|solutionrelative:nextprojectafteruts.shared\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71D0B869-ABC0-4F59-99A9-43E678592CA5}|NextProjectAfterUTS.Backend\\NextProjectAfterUTS.Backend.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts.backend\\models\\uploadrequest.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71D0B869-ABC0-4F59-99A9-43E678592CA5}|NextProjectAfterUTS.Backend\\NextProjectAfterUTS.Backend.csproj|solutionrelative:nextprojectafteruts.backend\\models\\uploadrequest.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts.shared\\services\\iformfactor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|solutionrelative:nextprojectafteruts.shared\\services\\iformfactor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts.shared\\dtos\\trainerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|solutionrelative:nextprojectafteruts.shared\\dtos\\trainerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts.shared\\dtos\\trainerdetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|solutionrelative:nextprojectafteruts.shared\\dtos\\trainerdetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts.shared\\dtos\\trainercreateupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|solutionrelative:nextprojectafteruts.shared\\dtos\\trainercreateupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts.shared\\dtos\\coursecreateupdatedto.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|solutionrelative:nextprojectafteruts.shared\\dtos\\coursecreateupdatedto.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts.shared\\dtos\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9836ABEF-510A-4281-9201-5E6CB0770FB6}|NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj|solutionrelative:nextprojectafteruts.shared\\dtos\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71D0B869-ABC0-4F59-99A9-43E678592CA5}|NextProjectAfterUTS.Backend\\NextProjectAfterUTS.Backend.csproj|c:\\pemrogramanmobile_640\\nextprojectafteruts\\nextprojectafteruts.backend\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71D0B869-ABC0-4F59-99A9-43E678592CA5}|NextProjectAfterUTS.Backend\\NextProjectAfterUTS.Backend.csproj|solutionrelative:nextprojectafteruts.backend\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3822e751-eb69-4b0e-b301-595a9e4c74d5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NavMenu.razor.css",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\Layout\\NavMenu.razor.css",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS.Shared\\Layout\\NavMenu.razor.css",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\Layout\\NavMenu.razor.css",
+              "RelativeToolTip": "NextProjectAfterUTS.Shared\\Layout\\NavMenu.razor.css",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAABMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-10T00:23:41.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS.Shared\\Layout\\MainLayout.razor",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "NextProjectAfterUTS.Shared\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T00:22:12.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeDocumentMoniker": "..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeToolTip": "..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAFgbAAAAAAAAAADwv3IbAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-12-09T23:59:23.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "app.css",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\wwwroot\\app.css",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS.Shared\\wwwroot\\app.css",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\wwwroot\\app.css",
+              "RelativeToolTip": "NextProjectAfterUTS.Shared\\wwwroot\\app.css",
+              "ViewState": "AgIAACcAAAAAAAAAAAApwDYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-09T23:37:08.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS.Shared\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "NextProjectAfterUTS.Shared\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T23:29:28.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Web\\Program.cs",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS.Web\\Program.cs",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Web\\Program.cs",
+              "RelativeToolTip": "NextProjectAfterUTS.Web\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAmwB0AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T23:17:20.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "NextProjectAfterUTS.Web",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Web\\NextProjectAfterUTS.Web.csproj",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS.Web\\NextProjectAfterUTS.Web.csproj",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Web\\NextProjectAfterUTS.Web.csproj",
+              "RelativeToolTip": "NextProjectAfterUTS.Web\\NextProjectAfterUTS.Web.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-09T23:17:15.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "NextProjectAfterUTS",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS\\NextProjectAfterUTS.csproj",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS\\NextProjectAfterUTS.csproj",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS\\NextProjectAfterUTS.csproj",
+              "RelativeToolTip": "NextProjectAfterUTS\\NextProjectAfterUTS.csproj",
+              "ViewState": "AgIAACwAAAAAAAAAAADwv0oAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-09T23:07:34.752Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "NextProjectAfterUTS.Shared",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj",
+              "RelativeToolTip": "NextProjectAfterUTS.Shared\\NextProjectAfterUTS.Shared.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-09T23:06:15.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS\\wwwroot\\index.html",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS\\wwwroot\\index.html",
+              "RelativeToolTip": "NextProjectAfterUTS\\wwwroot\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAACFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-12-09T22:26:33.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "app.css",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS\\wwwroot\\app.css",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS\\wwwroot\\app.css",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS\\wwwroot\\app.css",
+              "RelativeToolTip": "NextProjectAfterUTS\\wwwroot\\app.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-09T22:26:30.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS\\MauiProgram.cs",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS\\MauiProgram.cs",
+              "RelativeToolTip": "NextProjectAfterUTS\\MauiProgram.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAqwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T21:41:22.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Backend\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS.Backend\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Backend\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "NextProjectAfterUTS.Backend\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T21:41:16.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "NextProjectAfterUTS.Backend",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Backend\\NextProjectAfterUTS.Backend.csproj",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS.Backend\\NextProjectAfterUTS.Backend.csproj",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Backend\\NextProjectAfterUTS.Backend.csproj",
+              "RelativeToolTip": "NextProjectAfterUTS.Backend\\NextProjectAfterUTS.Backend.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-09T21:40:35.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Backend\\appsettings.json",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS.Backend\\appsettings.json",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Backend\\appsettings.json",
+              "RelativeToolTip": "NextProjectAfterUTS.Backend\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-09T20:27:58.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Backend\\Program.cs",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS.Backend\\Program.cs",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Backend\\Program.cs",
+              "RelativeToolTip": "NextProjectAfterUTS.Backend\\Program.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAQwEMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T20:15:36.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "UploadRequest.cs.cs",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Backend\\Models\\UploadRequest.cs.cs",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS.Backend\\Models\\UploadRequest.cs.cs",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Backend\\Models\\UploadRequest.cs.cs",
+              "RelativeToolTip": "NextProjectAfterUTS.Backend\\Models\\UploadRequest.cs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T19:36:09.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TrainerService.cs",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\Services\\TrainerService.cs",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS.Shared\\Services\\TrainerService.cs",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\Services\\TrainerService.cs",
+              "RelativeToolTip": "NextProjectAfterUTS.Shared\\Services\\TrainerService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAADwvzUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:57:10.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ITrainerService.cs",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\Services\\ITrainerService.cs",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS.Shared\\Services\\ITrainerService.cs",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\Services\\ITrainerService.cs",
+              "RelativeToolTip": "NextProjectAfterUTS.Shared\\Services\\ITrainerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:56:59.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IFormFactor.cs",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\Services\\IFormFactor.cs",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS.Shared\\Services\\IFormFactor.cs",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\Services\\IFormFactor.cs",
+              "RelativeToolTip": "NextProjectAfterUTS.Shared\\Services\\IFormFactor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:56:54.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ICourseService.cs",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\Services\\ICourseService.cs",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS.Shared\\Services\\ICourseService.cs",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\Services\\ICourseService.cs",
+              "RelativeToolTip": "NextProjectAfterUTS.Shared\\Services\\ICourseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:56:42.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CourseService.cs",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\Services\\CourseService.cs",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS.Shared\\Services\\CourseService.cs",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\Services\\CourseService.cs",
+              "RelativeToolTip": "NextProjectAfterUTS.Shared\\Services\\CourseService.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAADwvzYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:55:57.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TrainerList.razor",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\Pages\\TrainerList.razor",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS.Shared\\Pages\\TrainerList.razor",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\Pages\\TrainerList.razor",
+              "RelativeToolTip": "NextProjectAfterUTS.Shared\\Pages\\TrainerList.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T18:55:37.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TrainerEdit.razor",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\Pages\\TrainerEdit.razor",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS.Shared\\Pages\\TrainerEdit.razor",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\Pages\\TrainerEdit.razor",
+              "RelativeToolTip": "NextProjectAfterUTS.Shared\\Pages\\TrainerEdit.razor",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T18:55:17.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TrainerDetail.razor",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\Pages\\TrainerDetail.razor",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS.Shared\\Pages\\TrainerDetail.razor",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\Pages\\TrainerDetail.razor",
+              "RelativeToolTip": "NextProjectAfterUTS.Shared\\Pages\\TrainerDetail.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T18:55:03.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TrainerCreate.razor",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\Pages\\TrainerCreate.razor",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS.Shared\\Pages\\TrainerCreate.razor",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\Pages\\TrainerCreate.razor",
+              "RelativeToolTip": "NextProjectAfterUTS.Shared\\Pages\\TrainerCreate.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T18:54:54.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS.Shared\\Pages\\Home.razor",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\Pages\\Home.razor",
+              "RelativeToolTip": "NextProjectAfterUTS.Shared\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T18:54:46.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CourseList.razor",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\Pages\\CourseList.razor",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS.Shared\\Pages\\CourseList.razor",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\Pages\\CourseList.razor",
+              "RelativeToolTip": "NextProjectAfterUTS.Shared\\Pages\\CourseList.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T18:54:20.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CourseEdit.razor",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\Pages\\CourseEdit.razor",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS.Shared\\Pages\\CourseEdit.razor",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\Pages\\CourseEdit.razor",
+              "RelativeToolTip": "NextProjectAfterUTS.Shared\\Pages\\CourseEdit.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T18:54:05.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CourseDetail.razor",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\Pages\\CourseDetail.razor",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS.Shared\\Pages\\CourseDetail.razor",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\Pages\\CourseDetail.razor",
+              "RelativeToolTip": "NextProjectAfterUTS.Shared\\Pages\\CourseDetail.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T18:53:29.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CourseCreate.razor",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\Pages\\CourseCreate.razor",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS.Shared\\Pages\\CourseCreate.razor",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\Pages\\CourseCreate.razor",
+              "RelativeToolTip": "NextProjectAfterUTS.Shared\\Pages\\CourseCreate.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T18:53:18.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Trainer.cs",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\Models\\Trainer.cs",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS.Shared\\Models\\Trainer.cs",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\Models\\Trainer.cs",
+              "RelativeToolTip": "NextProjectAfterUTS.Shared\\Models\\Trainer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:53:04.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS.Shared\\Models\\Course.cs",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\Models\\Course.cs",
+              "RelativeToolTip": "NextProjectAfterUTS.Shared\\Models\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:52:54.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "TrainerDto.cs",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\DTOs\\TrainerDto.cs",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS.Shared\\DTOs\\TrainerDto.cs",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\DTOs\\TrainerDto.cs",
+              "RelativeToolTip": "NextProjectAfterUTS.Shared\\DTOs\\TrainerDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:52:45.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "TrainerDetailDto.cs",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\DTOs\\TrainerDetailDto.cs",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS.Shared\\DTOs\\TrainerDetailDto.cs",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\DTOs\\TrainerDetailDto.cs",
+              "RelativeToolTip": "NextProjectAfterUTS.Shared\\DTOs\\TrainerDetailDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:52:38.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "TrainerCreateUpdateDto.cs",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\DTOs\\TrainerCreateUpdateDto.cs",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS.Shared\\DTOs\\TrainerCreateUpdateDto.cs",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\DTOs\\TrainerCreateUpdateDto.cs",
+              "RelativeToolTip": "NextProjectAfterUTS.Shared\\DTOs\\TrainerCreateUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:52:31.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "CourseDto.cs",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\DTOs\\CourseDto.cs",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS.Shared\\DTOs\\CourseDto.cs",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\DTOs\\CourseDto.cs",
+              "RelativeToolTip": "NextProjectAfterUTS.Shared\\DTOs\\CourseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:52:21.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CourseCreateUpdateDto.cs.cs",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\DTOs\\CourseCreateUpdateDto.cs.cs",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS.Shared\\DTOs\\CourseCreateUpdateDto.cs.cs",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Shared\\DTOs\\CourseCreateUpdateDto.cs.cs",
+              "RelativeToolTip": "NextProjectAfterUTS.Shared\\DTOs\\CourseCreateUpdateDto.cs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:52:15.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Backend\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS.Backend\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Backend\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "NextProjectAfterUTS.Backend\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:50:40.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UploadController.cs.cs",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Backend\\Controllers\\UploadController.cs.cs",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS.Backend\\Controllers\\UploadController.cs.cs",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Backend\\Controllers\\UploadController.cs.cs",
+              "RelativeToolTip": "NextProjectAfterUTS.Backend\\Controllers\\UploadController.cs.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAcwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:50:07.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TrainersController.cs",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Backend\\Controllers\\TrainersController.cs",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS.Backend\\Controllers\\TrainersController.cs",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Backend\\Controllers\\TrainersController.cs",
+              "RelativeToolTip": "NextProjectAfterUTS.Backend\\Controllers\\TrainersController.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAcwLQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:49:38.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EnglishCourseController.cs",
+              "DocumentMoniker": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Backend\\Controllers\\EnglishCourseController.cs",
+              "RelativeDocumentMoniker": "NextProjectAfterUTS.Backend\\Controllers\\EnglishCourseController.cs",
+              "ToolTip": "C:\\PemrogramanMobile_640\\NextProjectAfterUTS\\NextProjectAfterUTS.Backend\\Controllers\\EnglishCourseController.cs",
+              "RelativeToolTip": "NextProjectAfterUTS.Backend\\Controllers\\EnglishCourseController.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAswJ8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:48:49.359Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

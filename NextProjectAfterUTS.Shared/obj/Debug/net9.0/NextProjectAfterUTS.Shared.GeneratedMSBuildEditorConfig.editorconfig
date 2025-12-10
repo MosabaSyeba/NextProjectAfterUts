@@ -1,0 +1,73 @@
+is_global = true
+build_property.TargetFramework = net9.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows,browser
+build_property.RootNamespace = NextProjectAfterUTS.Shared
+build_property.RootNamespace = NextProjectAfterUTS.Shared
+build_property.ProjectDir = C:\PemrogramanMobile_640\NextProjectAfterUTS\NextProjectAfterUTS.Shared\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\PemrogramanMobile_640\NextProjectAfterUTS\NextProjectAfterUTS.Shared
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/PemrogramanMobile_640/NextProjectAfterUTS/NextProjectAfterUTS.Shared/Pages/CourseCreate.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ291cnNlQ3JlYXRlLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/PemrogramanMobile_640/NextProjectAfterUTS/NextProjectAfterUTS.Shared/Pages/CourseDetail.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ291cnNlRGV0YWlsLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/PemrogramanMobile_640/NextProjectAfterUTS/NextProjectAfterUTS.Shared/Pages/CourseEdit.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ291cnNlRWRpdC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/PemrogramanMobile_640/NextProjectAfterUTS/NextProjectAfterUTS.Shared/Pages/CourseList.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ291cnNlTGlzdC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/PemrogramanMobile_640/NextProjectAfterUTS/NextProjectAfterUTS.Shared/Pages/Home.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSG9tZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/PemrogramanMobile_640/NextProjectAfterUTS/NextProjectAfterUTS.Shared/Pages/TrainerCreate.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVHJhaW5lckNyZWF0ZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/PemrogramanMobile_640/NextProjectAfterUTS/NextProjectAfterUTS.Shared/Pages/TrainerDetail.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVHJhaW5lckRldGFpbC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/PemrogramanMobile_640/NextProjectAfterUTS/NextProjectAfterUTS.Shared/Pages/TrainerEdit.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVHJhaW5lckVkaXQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/PemrogramanMobile_640/NextProjectAfterUTS/NextProjectAfterUTS.Shared/Pages/TrainerList.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVHJhaW5lckxpc3QucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/PemrogramanMobile_640/NextProjectAfterUTS/NextProjectAfterUTS.Shared/Routes.razor]
+build_metadata.AdditionalFiles.TargetPath = Um91dGVzLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/PemrogramanMobile_640/NextProjectAfterUTS/NextProjectAfterUTS.Shared/_Imports.razor]
+build_metadata.AdditionalFiles.TargetPath = X0ltcG9ydHMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/PemrogramanMobile_640/NextProjectAfterUTS/NextProjectAfterUTS.Shared/Layout/MainLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = TGF5b3V0XE1haW5MYXlvdXQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-ao1i8fqd9g
+
+[C:/PemrogramanMobile_640/NextProjectAfterUTS/NextProjectAfterUTS.Shared/Layout/NavMenu.razor]
+build_metadata.AdditionalFiles.TargetPath = TGF5b3V0XE5hdk1lbnUucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-njr6ecxdpz

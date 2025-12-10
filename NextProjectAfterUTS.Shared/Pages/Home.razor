@@ -1,0 +1,39 @@
+﻿@page "/"
+@using NextProjectAfterUTS.Shared.Services
+@inject IFormFactor FormFactor
+
+<PageTitle>Welcome</PageTitle>
+
+<div class="p-6 md:p-10 bg-white rounded-xl shadow-lg">
+    <h1 class="text-4xl font-extrabold text-teal-600 mb-4">Welcome to the Training Management System!</h1>
+
+    <p class="text-lg text-gray-700 mb-6">
+        This is the centralized system for managing all your courses and trainers.
+        Use the navigation menu on the left to get started with managing your data.
+    </p>
+
+    <div class="bg-gray-50 p-4 rounded-lg border border-gray-200">
+        <h2 class="text-xl font-semibold text-gray-800 mb-2">Technical Details</h2>
+        <p class="text-base text-gray-600">
+            This application is running on
+            <strong class="text-teal-700">@platform</strong>
+            and optimized for the
+            <strong class="text-teal-700">@factor</strong>
+            form factor.
+        </p>
+    </div>
+
+    <div class="mt-6 flex flex-col sm:flex-row gap-4">
+        <a href="/courses" class="px-6 py-3 bg-indigo-500 text-white font-bold rounded-lg shadow-md hover:bg-indigo-600 transition duration-150 text-center">
+            <span class="oi oi-book mr-2"></span> View Courses
+        </a>
+        <a href="/trainers" class="px-6 py-3 bg-teal-500 text-white font-bold rounded-lg shadow-md hover:bg-teal-600 transition duration-150 text-center">
+            <span class="oi oi-person mr-2"></span> Manage Trainers
+        </a>
+    </div>
+</div>
+
+@code {
+    private string factor => FormFactor.GetFormFactor();
+    private string platform => FormFactor.GetPlatform();
+}

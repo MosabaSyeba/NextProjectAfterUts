@@ -1,0 +1,155 @@
+@page "/courses/detail/{Id:int}"
+@using NextProjectAfterUTS.Shared.DTOs
+@using NextProjectAfterUTS.Shared.Services
+@inject ICourseService CourseService
+@inject NavigationManager NavManager
+
+<PageTitle>Detail Kursus</PageTitle>
+
+<div class="container mx-auto p-4 md:p-8">
+    @if (isLoading)
+    {
+        <div class="flex justify-center items-center h-48">
+            <div class="animate-spin rounded-full h-16 w-16 border-b-4 border-teal-500"></div>
+            <p class="ml-4 text-lg text-gray-600">Memuat data Kursus...</p>
+        </div>
+    }
+    else if (!string.IsNullOrEmpty(errorMessage))
+    {
+        <div class="p-4 mb-4 text-base text-red-800 rounded-lg bg-red-100 border border-red-400 font-medium" role="alert">
+            <span class="font-bold">Error!</span> Terjadi kesalahan: @errorMessage
+        </div>
+    }
+    else if (course == null)
+    {
+        <div class="p-4 mb-4 text-base text-yellow-800 rounded-lg bg-yellow-100 border border-yellow-400 font-medium" role="alert">
+            Kursus dengan ID <span class="font-bold">@Id</span> tidak ditemukan.
+        </div>
+    }
+    else
+    {
+        <!-- Header -->
+        <div class="flex justify-between items-center mb-8 pb-4 border-b border-gray-200">
+            <h1 class="text-4xl font-extrabold text-gray-800">@course.Title</h1>
+            <span class="inline-flex items-center rounded-full bg-teal-100 px-3 py-1 text-sm font-medium text-teal-800">
+                Kursus Bahasa Inggris
+            </span>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+
+            <!-- Kolom Kiri: Info Kursus & Trainer -->
+            <div class="lg:col-span-1 space-y-6">
+
+                <!-- Card Info Kursus -->
+                <div class="bg-white p-6 rounded-xl shadow-xl border-l-4 border-teal-600">
+                    <h2 class="text-xl font-bold mb-4 text-gray-700 flex items-center">
+                        <span class="oi oi-book mr-2 text-teal-600"></span> Data Kursus
+                    </h2>
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center border-b pb-2">
+                            <dt class="text-sm font-medium text-gray-500">Durasi</dt>
+                            <dd class="text-base font-semibold text-gray-900">
+                                <span class="oi oi-clock mr-1"></span> @course.DurationHours Jam
+                            </dd>
+                        </div>
+                        <div class="flex justify-between items-center border-b pb-2">
+                            <dt class="text-sm font-medium text-gray-500">ID Kursus</dt>
+                            <dd class="text-base font-semibold text-gray-900">#@course.Id</dd>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card Trainer -->
+                <div class="bg-white p-6 rounded-xl shadow-xl border-l-4 border-blue-600">
+                    <h2 class="text-xl font-bold mb-4 text-gray-700 flex items-center">
+                        <span class="oi oi-person mr-2 text-blue-600"></span> Trainer
+                    </h2>
+                    <div class="flex items-center space-x-4">
+                        <span class="h-12 w-12 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 text-xl font-bold">
+                            @(course.TrainerName.Length > 0 ? course.TrainerName[0].ToString() : "?")
+                        </span>
+                        <div>
+                            <p class="text-lg font-bold text-gray-900">@course.TrainerName</p>
+                            <p class="text-sm text-gray-500">@course.TrainerSkill</p>
+                        </div>
+                    </div>
+                    <a href="/trainers/detail/@course.TrainerId" class="mt-4 block text-blue-600 hover:text-blue-800 transition duration-150 text-sm font-medium">
+                        Lihat Profil Trainer <span class="oi oi-arrow-right ml-1 text-xs"></span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Kolom Kanan: Deskripsi & Harga -->
+            <div class="lg:col-span-2 space-y-8">
+                <!-- Deskripsi -->
+                <div class="bg-white p-8 rounded-xl shadow-xl">
+                    <h2 class="text-2xl font-bold mb-4 text-gray-800 border-b pb-2 flex items-center">Deskripsi Lengkap</h2>
+                    <p class="text-gray-700 whitespace-pre-wrap leading-relaxed">@course.Description</p>
+                </div>
+
+                <!-- Harga -->
+                <div class="bg-teal-50 p-6 rounded-xl shadow-inner flex justify-between items-center border border-teal-200">
+                    <div>
+                        <p class="text-sm font-medium text-teal-600">Harga Kursus</p>
+                        <p class="text-3xl font-extrabold text-green-700 mt-1">@FormatCurrency(course.Price)</p>
+                    </div>
+                    <button class="bg-teal-600 hover:bg-teal-700 text-white font-bold py-3 px-6 rounded-lg shadow-md transition duration-200">
+                        Daftar Sekarang
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tombol Kembali -->
+        <div class="mt-10 pt-4 border-t border-gray-200 flex justify-start">
+            <button class="inline-flex items-center rounded-full border border-gray-300 bg-white px-5 py-2.5 text-sm font-medium text-gray-700 shadow-sm hover:bg-gray-100 transition duration-150 focus:outline-none focus:ring-2 focus:ring-teal-500 focus:ring-offset-2"
+                    @onclick="GoBack">
+                <span class="oi oi-chevron-left mr-2" aria-hidden="true"></span> Kembali ke Daftar Kursus
+            </button>
+        </div>
+    }
+</div>
+
+@code {
+    [Parameter] public int Id { get; set; }
+    private CourseDto? course;
+    private bool isLoading = true;
+    private string errorMessage = string.Empty;
+
+    protected override async Task OnInitializedAsync()
+    {
+        if (Id <= 0)
+        {
+            errorMessage = "ID Kursus tidak valid.";
+            isLoading = false;
+            return;
+        }
+        await LoadCourseDetail();
+    }
+
+    private async Task LoadCourseDetail()
+    {
+        try
+        {
+            course = await CourseService.GetCourseDetails(Id);
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine($"Error loading course details (ID: {Id}): {ex.Message}");
+            errorMessage = $"Gagal memuat detail kursus: {ex.Message}";
+        }
+        finally
+        {
+            isLoading = false;
+        }
+    }
+
+    private void GoBack() => NavManager.NavigateTo("/courses");
+
+    private string FormatCurrency(decimal price)
+    {
+        try { return price.ToString("C0", System.Globalization.CultureInfo.CreateSpecificCulture("id-ID")); }
+        catch { return $"Rp {price:N0}"; }
+    }
+}

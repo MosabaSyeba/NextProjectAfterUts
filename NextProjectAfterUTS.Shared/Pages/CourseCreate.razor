@@ -1,0 +1,123 @@
+﻿@page "/courses/create"
+@using NextProjectAfterUTS.Shared.DTOs
+@using Microsoft.AspNetCore.Components.Forms
+@inject HttpClient Http
+@inject NavigationManager Nav
+
+<PageTitle>Add Course</PageTitle>
+
+<h2 class="mb-4">Add New Course</h2>
+
+<EditForm Model="@course" OnValidSubmit="SaveCourse">
+    <DataAnnotationsValidator />
+    <ValidationSummary />
+
+    <div class="container">
+
+        <!-- Course Name -->
+        <div class="row mb-3">
+            <div class="col-md-3">
+                <label for="name" class="form-label">Course Name</label>
+            </div>
+            <div class="col-md-9">
+                <InputText id="name" class="form-control" @bind-Value="course.Title" />
+                <ValidationMessage For="@(() => course.Title)" />
+            </div>
+        </div>
+
+        <!-- Trainer Dropdown -->
+        <div class="row mb-3">
+            <div class="col-md-3">
+                <label for="trainer" class="form-label">Trainer</label>
+            </div>
+            <div class="col-md-9">
+                <InputSelect id="trainer" class="form-select" @bind-Value="selectedTrainerId">
+                    <option value="">-- Select Trainer --</option>
+                    @foreach (var t in trainers)
+                    {
+                        <option value="@t.Id">@t.Name (@t.Skill)</option>
+                    }
+                </InputSelect>
+                <ValidationMessage For="@(() => selectedTrainerId)" />
+            </div>
+        </div>
+
+        <!-- Description -->
+        <div class="row mb-3">
+            <div class="col-md-3">
+                <label for="desc" class="form-label">Description</label>
+            </div>
+            <div class="col-md-9">
+                <InputTextArea id="desc" class="form-control" @bind-Value="course.Description" />
+                <ValidationMessage For="@(() => course.Description)" />
+            </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="d-flex justify-content-end gap-2 mt-4">
+            <button type="button" class="btn btn-secondary" @onclick="Cancel">Cancel</button>
+            <button type="submit" class="btn btn-primary">Add Course</button>
+        </div>
+
+        <!-- Message Feedback -->
+        @if (!string.IsNullOrEmpty(message))
+        {
+            <div class="mt-4 p-3 rounded border-l-4 font-medium
+                        @(isSuccess ? "bg-green-50 border-green-500 text-green-700" : "bg-red-50 border-red-500 text-red-700")">
+                @message
+            </div>
+        }
+    </div>
+</EditForm>
+
+@code {
+    private CourseCreateUpdateDto course = new();
+    private List<TrainerDto> trainers = new();
+    private int? selectedTrainerId;
+    private string message = string.Empty;
+    private bool isSuccess = false;
+
+    protected override async Task OnInitializedAsync()
+    {
+        // Ambil list trainer dari API
+        trainers = await Http.GetFromJsonAsync<List<TrainerDto>>("api/trainer");
+    }
+
+    private async Task SaveCourse()
+    {
+        if (selectedTrainerId == null)
+        {
+            message = "Please select a trainer.";
+            isSuccess = false;
+            return;
+        }
+
+        // Assign selected trainer id ke course
+        course.TrainerId = selectedTrainerId.Value;
+
+        try
+        {
+            var response = await Http.PostAsJsonAsync("api/course", course);
+
+            if (response.IsSuccessStatusCode)
+            {
+                message = $"Course '{course.Title}' successfully added!";
+                isSuccess = true;
+                await Task.Delay(2000);
+                Nav.NavigateTo("/courses");
+            }
+            else
+            {
+                message = "Failed to add course. API returned an error.";
+                isSuccess = false;
+            }
+        }
+        catch (Exception ex)
+        {
+            message = $"Error: {ex.Message}";
+            isSuccess = false;
+        }
+    }
+
+    private void Cancel() => Nav.NavigateTo("/courses");
+}
